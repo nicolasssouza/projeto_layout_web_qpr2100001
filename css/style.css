@@ -12,3 +12,12 @@ h3{
     color: bisque;
 }
     
+label{
+    display: block;
+    padding: 20px 0px;
+}
+
+input{
+    display: block;
+    margin: 10px 0px
+}
